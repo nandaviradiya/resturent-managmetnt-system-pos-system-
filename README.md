@@ -77,11 +77,21 @@ Output: `mobile/android/app/build/outputs/apk/release/app-release.apk`
 
 ## Default Login Credentials
 
-- **Admin**: `admin` / `admin123`
-- **Manager**: `manager` / `manager123`
-- **Cashier**: `cashier` / `cashier123`
-- **Waiter**: `waiter` / `waiter123`
+- **Admin**: `admin` / `111`
+- **Manager**: `manager` / `222`
+- **Cashier**: `cashier` / `333`
+- **Waiter**: `waiter` / `444`
 
+- to change the passoword follow this step:-
+-   step 1:- code this git directory.
+-   step 2:- install any code editor and setup it in your pc.
+-   step 3:- open this directory in code editor.
+-   step 4:- now go to local-backend file and go to db file and find seed-users.js file.
+-   step 5:- in that there is seedUsers function.
+-   step 6:- and save it.
+
+- so follow this step to change the password
+  
 > **⚠️ IMPORTANT**: Change these credentials in production!
 
 ## Project Structure
