@@ -1,0 +1,39 @@
+{
+  "name": "pos-system",
+  "version": "1.0.0",
+  "description": "Unified Restaurant + Retail POS System",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "local-backend",
+    "cloud-backend",
+    "shared"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm run install:frontend && npm run install:local && npm run install:cloud",
+    "install:frontend": "cd frontend && npm install",
+    "install:local": "cd local-backend && npm install",
+    "install:cloud": "cd cloud-backend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:local": "cd local-backend && npm run dev",
+    "dev:cloud": "cd cloud-backend && npm run dev",
+    "build:windows": "cd frontend && npm run build:windows",
+    "build:android": "cd mobile && npm run build",
+    "test": "npm run test:local && npm run test:cloud && npm run test:frontend",
+    "test:local": "cd local-backend && npm test",
+    "test:cloud": "cd cloud-backend && npm test",
+    "test:frontend": "cd frontend && npm test"
+  },
+  "keywords": [
+    "pos",
+    "restaurant",
+    "retail",
+    "electron",
+    "capacitor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.4"
+  }
+}
